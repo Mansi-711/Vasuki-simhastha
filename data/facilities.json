@@ -1,0 +1,95 @@
+{
+  "parking": [
+    {
+      "name": "Parking A",
+      "lat": 23.182,
+      "lon": 75.78,
+      "available": 129
+    },
+    {
+      "name": "Parking B",
+      "lat": 23.171,
+      "lon": 75.792,
+      "available": 52
+    }
+  ],
+  "temple": [
+    {
+      "name": "Mahakaleshwar Temple",
+      "lat": 23.1765,
+      "lon": 75.7864
+    },
+    {
+      "name": "Harsiddhi Temple",
+      "lat": 23.1783,
+      "lon": 75.7818
+    }
+  ],
+  "medical": [
+    {
+      "name": "Medical Camp 1",
+      "lat": 23.177,
+      "lon": 75.784
+    },
+    {
+      "name": "Medical Camp 2",
+      "lat": 23.169,
+      "lon": 75.799
+    }
+  ],
+  "sanitation": [
+    {
+      "name": "Sanitation Point 1",
+      "lat": 23.1752,
+      "lon": 75.7892
+    },
+    {
+      "name": "Sanitation Point 2",
+      "lat": 23.1704,
+      "lon": 75.7935
+    }
+  ],
+  "water": [
+    {
+      "name": "Water Point 1",
+      "lat": 23.174,
+      "lon": 75.783
+    },
+    {
+      "name": "Water Point 2",
+      "lat": 23.179,
+      "lon": 75.791
+    }
+  ],
+  "food": [
+    {
+      "name": "Langar 1",
+      "lat": 23.176,
+      "lon": 75.79
+    },
+    {
+      "name": "Food Court",
+      "lat": 23.173,
+      "lon": 75.786
+    }
+  ],
+  "police": [
+    {
+      "name": "Police Booth 1",
+      "lat": 23.175,
+      "lon": 75.795
+    },
+    {
+      "name": "Police Booth 2",
+      "lat": 23.181,
+      "lon": 75.787
+    }
+  ],
+  "help": [
+    {
+      "name": "Help Desk 1",
+      "lat": 23.172,
+      "lon": 75.794
+    }
+  ]
+}
